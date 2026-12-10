@@ -23,5 +23,28 @@ repositories:
       url: https://github.com/fkie/async_web_server_cpp.git
       version: ros2-develop
     status: maintained
+  diagnostics:
+    doc:
+      type: git
+      url: https://github.com/ros/diagnostics.git
+      version: ros2
+    release:
+      packages:
+      - diagnostic_aggregator
+      - diagnostic_common_diagnostics
+      - diagnostic_remote_logging
+      - diagnostic_updater
+      - diagnostics
+      - self_test
+      tags:
+        release: release/lyrical/{package}/{version}
+      url: https://github.com/tgenovese/diagnostics-release.git
+      version: 4.4.7-1
+    source:
+      test_pull_requests: true
+      type: git
+      url: https://github.com/ros/diagnostics.git
+      version: ros2
+    status: maintained
 type: distribution
 version: 2
