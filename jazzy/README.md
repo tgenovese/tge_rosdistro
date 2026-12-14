@@ -55,7 +55,7 @@ Rebloomed to fix Debian dependencies.
 
 Remove dependency on connextdds as it does not exist on bookworm.
 
-See [this commit](https://github.com/tgenovese/rmw_implementation-release/commit/c59fc1c3d9c2e0631c7932220c12e606322339e4).
+See [this commit](https://github.com/tgenovese/rmw_implementation-release/commit/755318b4341e73874a7afdb94fff669aa33920ee).
 
 ## rosidl_dds
 
